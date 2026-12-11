@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "path": "photo.original.jpg",
+      "sha": "23ef7fedbf8f4200a75af1ab239f2f35795ffa7e",
+      "bytes": 191026
+    },
+    {
+      "path": "photo.thumbnail.jpg",
+      "sha": "1f0c4b833d3011cb9fc90441df7bc0ed083899c3",
+      "bytes": 82171
+    }
+  ]
+}
