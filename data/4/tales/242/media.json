@@ -7,8 +7,8 @@
     },
     {
       "path": "img/0.thumbnail.jpg",
-      "sha": "9a1bbd86d256b0302524bb2c79f50f71cf942047",
-      "bytes": 104073
+      "sha": "39a15afdea91f0ab93fe2ebf1dfd4a3489186d6f",
+      "bytes": 109125
     },
     {
       "path": "img/1.original.jpg",
@@ -17,8 +17,8 @@
     },
     {
       "path": "img/1.thumbnail.jpg",
-      "sha": "0d0c5b4e42fdd4d759bb3f8fb5c15b4a21224d3e",
-      "bytes": 89003
+      "sha": "2d94522398cf55ce2933a1c0c90f55f6c71d54a3",
+      "bytes": 91619
     },
     {
       "path": "img/2.original.jpg",
@@ -27,8 +27,8 @@
     },
     {
       "path": "img/2.thumbnail.jpg",
-      "sha": "d5e4140532a76722c82b8294aef6d141b61cd377",
-      "bytes": 129544
+      "sha": "9a3584d5712881438fdcdff9f3a907c9b676b115",
+      "bytes": 128569
     }
   ]
 }
