@@ -6,6 +6,9 @@
     "gender": "female",
     "url": "https://www.instagram.com/nadjarybka/",
     "info": "Дитяча авторка і літературна редакторка",
+    "roles": [
+      "author"
+    ],
     "create_date": "2026-12-14T12:28:40.793"
   },
   {
