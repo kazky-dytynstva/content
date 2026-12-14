@@ -2,13 +2,13 @@
   "files": [
     {
       "path": "img/0.original.jpg",
-      "sha": "cb5a6869e582fe7c9f9ee0eca198073417e07fe4",
-      "bytes": 264948
+      "sha": "d307cb025d04c2acbd8bb804c3f6558c6fcebca6",
+      "bytes": 247457
     },
     {
       "path": "img/0.thumbnail.jpg",
-      "sha": "ba277377d53beb0bca8e4e32373a0a742a7bf53b",
-      "bytes": 151562
+      "sha": "b55fe1c63af856f3691749e17c0623bf6d9dce3f",
+      "bytes": 143292
     }
   ]
 }
